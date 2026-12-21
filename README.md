@@ -1,5 +1,8 @@
 # pixel-desk-android
 
+> **Este proyecto se mudó a [`xeland314/pixel-desk`, carpeta `android/`](https://github.com/xeland314/pixel-desk/tree/main/android)**,
+> con todo su historial. Este repositorio queda archivado, en solo lectura.
+
 La habitación de [pixel-desk](https://github.com/xeland314/pixel-desk) en
 Android: un fondo animado con la mesa, el gato y un CRT que da la hora, y una
 pantalla de inicio a juego. Se pueden usar juntos o por separado.
